@@ -1,0 +1,11 @@
+box plot 
+- used for the numerical data
+- used to compare the distribution
+
+heatmap
+-used for categorical data
+-used to compare the relation between the data.
+- The value is between -1 to 1. The higher the more relation.
+
+scatter plot
+- used to compare how the 
